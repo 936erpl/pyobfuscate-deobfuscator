@@ -1,0 +1,5 @@
+C:\Users\admin\Desktop\1day-1project\pyobfuscate-deobfuscate>python deobfuscate.py
+print("Hello world!")
+input()
+
+C:\Users\admin\Desktop\1day-1project\pyobfuscate-deobfuscate>
